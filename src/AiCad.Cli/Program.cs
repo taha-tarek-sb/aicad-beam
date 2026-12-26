@@ -18,6 +18,7 @@ namespace AiCad.Cli
                 case "analyze": return Analyze(opt);
                 case "init": return Init(opt);
                 case "questions": return Questions();
+                case "callouts": return Callouts(opt);
                 case "version": Console.WriteLine("aicad 0.1.0"); return 0;
                 default: Usage(); return 2;
             }
@@ -31,6 +32,19 @@ namespace AiCad.Cli
             Console.WriteLine("                [--units auto|cm|mm] [--span 6000] [--arabic logical|visual] [--cover 25]");
             Console.WriteLine("  aicad questions");
             Console.WriteLine("  aicad version");
+        }
+
+        private static int Callouts(Dictionary<string, string> opt)
+        {
+            string entities;
+            if (!opt.TryGetValue("entities", out entities)) { Console.Error.WriteLine("محتاج --entities"); return 2; }
+            var dump = Io.ReadDump(entities);
+            var list = CalloutReader.Scan(dump);
+            Console.WriteLine(CalloutReader.Summarize(list));
+            var byLayer = new Dictionary<string, int>(StringComparer.Ordinal);
+            foreach (var c in list) { if (!byLayer.ContainsKey(c.Layer)) byLayer[c.Layer] = 0; byLayer[c.Layer]++; }
+            foreach (var kv in byLayer) Console.WriteLine("  طبقة " + kv.Key + ": " + kv.Value);
+            return 0;
         }
 
         private static int Questions()

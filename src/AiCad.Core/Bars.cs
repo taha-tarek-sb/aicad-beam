@@ -10,15 +10,15 @@ namespace AiCad.Core
     public static class Bars
     {
         private static readonly Regex GroupRe = new Regex(
-            @"(\d{1,2})\s*(?:[Tt\u00D8\u00F8\u03A6\u03C6\u0642Qq]|\u00D8|\u0424)\s*(\d{1,2}(?:\.\d+)?)",
+            @"(\d{1,2})\s*[Tt\u00D8\u00F8\u03A6\u03C6\u0642Qq\u00E8\u00E9\u00CA\u00CB]\s*(\d{1,2}(?:\.\d+)?)",
             RegexOptions.Compiled);
 
         private static readonly Regex StirrupRe = new Regex(
-            @"(?:[Tt\u00D8\u00F8\u03A6\u03C6\u0642Qq]\s*)?(\d{1,2}(?:\.\d+)?)\s*@\s*(\d{2,4})",
+            @"(?:[Tt\u00D8\u00F8\u03A6\u03C6\u0642Qq\u00E8\u00E9\u00CA\u00CB]\s*)?(\d{1,2}(?:\.\d+)?)\s*@\s*(\d{2,4})",
             RegexOptions.Compiled);
 
         private static readonly Regex LooseDiaRe = new Regex(
-            @"[Tt\u00D8\u00F8\u03A6\u03C6\u0642Qq]\s*(\d{1,2}(?:\.\d+)?)",
+            @"[Tt\u00D8\u00F8\u03A6\u03C6\u0642Qq\u00E8\u00E9\u00CA\u00CB]\s*(\d{1,2}(?:\.\d+)?)",
             RegexOptions.Compiled);
 
         public static string Clean(string s)

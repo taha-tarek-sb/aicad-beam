@@ -299,8 +299,20 @@ namespace AiCad.Core
             var table = ScheduleReader.Detect(dump.Texts, res.Log);
             if (table == null)
             {
-                res.Status = "error";
-                res.Warnings.Add("مفيش جدول كمرات مفهوم في الرسم — محتاج صف عنوان فيه كلمة كمرة + عرض + عمق + تسليح.");
+                var callouts = CalloutReader.Scan(dump);
+                if (callouts.Count > 0)
+                {
+                    res.Status = "no-schedule";
+                    res.Warnings.Add("مفيش جدول كمرات بصف عنوان في الرسم، لكن فيه تسليح مرسوم كاستدعاءات على الكمرات: "
+                                     + CalloutReader.Summarize(callouts));
+                    res.Warnings.Add("المسار المطلوب للوحة زي دي: قراءة الاستدعاءات وربطها بالكمرة بالجغرافيا (مرحلة تانية).");
+                    res.Log.Add("callouts=" + callouts.Count);
+                }
+                else
+                {
+                    res.Status = "error";
+                    res.Warnings.Add("مفيش جدول كمرات مفهوم في الرسم — محتاج صف عنوان فيه كلمة كمرة + عرض + عمق + تسليح.");
+                }
                 return res;
             }
             res.Beams = ScheduleReader.Read(table, conv, res.Log, res.Warnings);
