@@ -18,6 +18,14 @@
 
 ![نموذج شوب دروينج مولّد من الأداة](docs/shop-drawing-sample.png)
 
+## القياس والبنود (مكتبة خارجية)
+القياس الهندسي (أطوال، مساحات، بلوكات) وتحويله لبنود مسعّرة بيفوض لمكتبة **dxf-takeoff** (MIT، نسخة مثبّتة) — التفاصيل والترخيص في `vendor/README.md`.
+بنشغّلها من `tools/takeoff_guarded.py` اللي بيتحقق من وحدة الرسم الأول من الأبعاد المرسومة نفسها بدل ما يثق في `$INSUNITS`:
+```
+python3 tools/dxf_units.py لوحة.dxf
+python3 tools/takeoff_guarded.py لوحة.dxf --out-units m --rules takeoff.toml --xlsx boq.xlsx
+```
+
 ## التشغيل
 
 ### 1) النسخة اللي بتشتغل من غير أوتوكاد (قلب الحساب)
@@ -84,6 +92,16 @@ service, no paid API. AutoCAD 2021 or newer, Windows.
    table laid out right-to-left.
 5. **AutoCAD commands** — `AICADBEAM` (read and draw), `AICADBEAMSETUP` (re-answer the convention),
    `AICADBEAMCHECK` (report only). One UNDO reverts the generated drawing.
+
+## Measurement and BOQ (third-party)
+Geometric measurement (lengths, areas, block counts) and the priced BOQ come from **dxf-takeoff**
+(MIT, pinned version) — see `vendor/README.md` for the attribution and the exact commit.
+We run it through `tools/takeoff_guarded.py`, which verifies the drawing unit from the drawing's
+own dimensions before trusting `$INSUNITS`:
+```
+python3 tools/dxf_units.py drawing.dxf
+python3 tools/takeoff_guarded.py drawing.dxf --out-units m --rules takeoff.toml --xlsx boq.xlsx
+```
 
 ## Build and run
 

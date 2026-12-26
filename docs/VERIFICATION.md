@@ -45,3 +45,22 @@ AutoCAD 2021+), on a copy of a plan.
 - Reinforcement is taken from the table only; "computed from loads" is phase 2.
 - Arabic rendering inside AutoCAD depends on the text style's font; the sidecar setting
   `arabicText: visual` covers CAD stacks that do not apply bidi themselves.
+
+## 5. Real office drawings (26 Dec 2026)
+
+Three DWGs from the office (STR Shops & Cafeteria BLDG.2/3/4, AC1032) were converted with
+LibreDWG 0.13.3 (`dwg2dxf`, built from source here) and read with ezdxf.
+
+- No `ACAD_TABLE` in any of them: there is no beam-schedule table. Reinforcement is drawn as
+  callouts on layers `Top STEEL` / `BOTT STEEL` / `ST-BEAMS`.
+- Arabic text is written with the SHX font `xarb.shx` (style `MK`), so it reaches any reader
+  (including the AutoCAD API) as Latin glyph codes.
+- Callouts read: BLDG.2 327 callouts / 1,576 bars / 5,178 m ~ 7.1 t; BLDG.3 558 / 2,711 /
+  8,908 m ~ 13.9 t; BLDG.4 79 / 411 / 1,004 m ~ 1.5 t (lengths from the nearest `G = 3.00 L` tag).
+- Unit check (`tools/dxf_units.py`): all three are drawn in **metres** (891/1,010/228 dimensions,
+  median 0.85/1.70/0.80 units, largest 18.5/38.0/24.0). BLDG.2's header agrees; BLDG.3 and
+  BLDG.4 claim inches, so dxf-takeoff without the guard under-reports by 39.4x.
+- With the guard: BLDG.2 70,504 m of lines / 139,394 m2, BLDG.3 131,747 m / 176,101 m2,
+  BLDG.4 47,364 m / 139,900 m2. Areas are loop-chained regions, not rooms: filter per layer.
+- A 3-line rules file on BLDG.2 produced a BOQ of 712,621.44 EGP (walls 5,527.5 m +5% x 120;
+  hatch 326.3 m2 +10% x 45) and listed every layer/block it could not map.
