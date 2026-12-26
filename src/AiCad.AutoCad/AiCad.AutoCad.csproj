@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- AutoCAD 2021-2024 load .NET Framework 4.8 assemblies; AutoCAD 2025+ load .NET 8.
+       Point AcCadDir at the ObjectARX folder of the installed AutoCAD, e.g.
+       C:\Program Files\Autodesk\AutoCAD 2024\
+       Build: dotnet build -c Release -p:AcCadDir="C:\Program Files\Autodesk\AutoCAD 2024\" -->
+  <PropertyGroup>
+    <TargetFrameworks>net48;net8.0-windows</TargetFrameworks>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>AiCad.AutoCad</AssemblyName>
+    <RootNamespace>AiCad.AutoCad</RootNamespace>
+    <AcCadDir Condition="'$(AcCadDir)' == ''">C:\Program Files\Autodesk\AutoCAD 2024\</AcCadDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../AiCad.Core/AiCad.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="acdbmgd"><HintPath>$(AcCadDir)acdbmgd.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="acmgd"><HintPath>$(AcCadDir)acmgd.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="accoremgd"><HintPath>$(AcCadDir)accoremgd.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
