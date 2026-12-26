@@ -35,3 +35,20 @@ produces one "beam" with 57 callouts.
 
 Until step 4 lands, a per-beam table can be produced with positional marks (`BEAM-01`,
 `BEAM-02`, …) plus the sheet coordinates, which is still usable for checking quantities.
+
+## Prototype (26 Dec 2026)
+
+`tools/beam_map.py` does steps 1–3 above without the beam names: it groups bar polylines on
+`Top STEEL` / `BOTT STEEL` by midpoint distance and direction, attaches each callout to the
+nearest group, and writes one row per group (`--csv`).
+
+First run with `--eps 6 --angle 20`:
+
+| drawing | bar polylines | groups | callouts attached |
+|---|---|---|---|
+| BLDG.2 | 253 | 47 | 257 / 323 |
+| BLDG.3 | 488 | 312 | 398 / 552 |
+| BLDG.4 | 57 | 32 | 39 / 73 |
+
+BLDG.3 fragmenting into 312 groups shows the parameters are not calibrated yet: the grouping
+must be tuned against a beam count a surveyor confirms on one drawing, then applied to the rest.
