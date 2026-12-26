@@ -23,7 +23,10 @@ namespace AiCad.Core
 
         public static string Clean(string s)
         {
-            return Arabic.Normalize(s ?? "").Replace('\u060C', ',');
+            string t = Arabic.Normalize(s ?? "").Replace('\u060C', ',');
+            // AutoCAD control codes used in real drawings: %%C = diameter, %%D = degree, %%P = +/-
+            t = t.Replace("%%C", "\u00D8").Replace("%%c", "\u00D8").Replace("%%D", "\u00B0").Replace("%%d", "\u00B0").Replace("%%P", "\u00B1").Replace("%%p", "\u00B1");
+            return t;
         }
 
         public static List<BarGroup> ParseGroups(string cell)

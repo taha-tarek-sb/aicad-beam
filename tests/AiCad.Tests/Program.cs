@@ -64,6 +64,9 @@ namespace AiCad.Tests
             Check("Ø8@150 -> 8/150", Bars.TryParseStirrup("Ø8@150", out s) && Math.Abs(s.SpacingMm - 150) < 0.001);
             Check("8@20 -> 8/200", Bars.TryParseStirrup("8@20", out s) && Math.Abs(s.SpacingMm - 200) < 0.001);
             Check("bare T10 keeps 150 default", Bars.TryParseStirrup("T10", out s) && s.DiaMm == 10 && !s.Parsed);
+            Check("%%C10@200 (AutoCAD diameter code) -> 10/200", Bars.TryParseStirrup("%%C10@200", out s) && s.DiaMm == 10 && Math.Abs(s.SpacingMm - 200) < 0.001);
+            Check("6 è 12 (Arabic SHX diameter glyph)", Bars.ParseGroups("6   \u00E8    12   \\  L ").Count == 1 && Bars.ParseGroups("6   \u00E8    12   \\  L ")[0].DiaMm == 12);
+            Check("%%C16 in a group cell", Bars.ParseGroups("3%%C16").Count == 1 && Bars.ParseGroups("3%%C16")[0].DiaMm == 16);
         }
 
         private static void UnitTests()
