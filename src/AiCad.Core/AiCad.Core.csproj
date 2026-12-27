@@ -1,10 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
     <LangVersion>9.0</LangVersion>
     <Nullable>disable</Nullable>
     <AssemblyName>AiCad.Core</AssemblyName>
     <RootNamespace>AiCad.Core</RootNamespace>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <PublishTrimmed Condition="'$(TargetFramework)' == 'netstandard2.0'">false</PublishTrimmed>
+    <IsTrimmable Condition="'$(TargetFramework)' == 'netstandard2.0'">false</IsTrimmable>
   </PropertyGroup>
 </Project>

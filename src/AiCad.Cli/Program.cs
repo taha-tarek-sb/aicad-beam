@@ -10,7 +10,31 @@ namespace AiCad.Cli
     {
         public static int Main(string[] args)
         {
-            if (args.Length == 0) { Usage(); return 2; }
+            if (args.Length == 0)
+            {
+                // Double-click friendly: run the only DXF in this folder, else explain and wait.
+                var here = Directory.GetFiles(Directory.GetCurrentDirectory(), "*.dxf");
+                Console.WriteLine("AiCad Beam Agent 0.2.0 — قراءة جدول كمرات من DXF وحساب جدول التسليح");
+                Console.WriteLine();
+                if (here.Length == 1)
+                {
+                    Console.WriteLine("لقيت ملف واحد في الفولدر: " + Path.GetFileName(here[0]));
+                    Console.WriteLine();
+                    return Run(new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { { "dxf", here[0] } }) ;
+                }
+                Console.WriteLine("طريقة الاستخدام:");
+                Console.WriteLine("  ١) حط ملف DXF في نفس فولدر aicad.exe (ملف واحد بس)");
+                Console.WriteLine("  ٢) دبل كليك على aicad.exe");
+                Console.WriteLine("  ٣) هيطلع لك تقرير الكمرات + ملف <اسم الملف>.bbs.csv يفتح في إكسل");
+                Console.WriteLine();
+                Console.WriteLine("أو من الـCMD:  aicad.exe run --dxf \"لوحة.dxf\"");
+                if (here.Length > 1)
+                    Console.WriteLine("(فيه " + here.Length + " ملفات DXF في الفولدر — حدد واحد بالأمر فوق)");
+                Console.WriteLine();
+                Console.WriteLine("اضغط أي زر للإغلاق...");
+                try { Console.ReadKey(true); } catch (Exception) { }
+                return 0;
+            }
             string cmd = args[0];
             var opt = Parse(args, 1);
             switch (cmd)
@@ -19,6 +43,7 @@ namespace AiCad.Cli
                 case "init": return Init(opt);
                 case "questions": return Questions();
                 case "callouts": return Callouts(opt);
+                case "run": return Run(opt);
                 case "version": Console.WriteLine("aicad 0.1.0"); return 0;
                 default: Usage(); return 2;
             }
@@ -45,6 +70,69 @@ namespace AiCad.Cli
             foreach (var c in list) { if (!byLayer.ContainsKey(c.Layer)) byLayer[c.Layer] = 0; byLayer[c.Layer]++; }
             foreach (var kv in byLayer) Console.WriteLine("  طبقة " + kv.Key + ": " + kv.Value);
             return 0;
+        }
+
+        private static int Run(Dictionary<string, string> opt)
+        {
+            string dxf;
+            if (!opt.TryGetValue("dxf", out dxf)) { Console.Error.WriteLine("محتاج --dxf ملف.dxf"); return 2; }
+            if (!File.Exists(dxf)) { Console.Error.WriteLine("الملف مش موجود: " + dxf); return 2; }
+
+            DxfReader.ReadStats stats;
+            var dump = DxfReader.Read(dxf, out stats);
+
+            string settingsPath = opt.ContainsKey("settings") ? opt["settings"] : Io.SidecarPath(dxf);
+            bool existed;
+            var conv = Io.LoadConvention(settingsPath, out existed);
+
+            var res = Analyzer.Run(dump, conv, settingsPath, true);
+            foreach (var n in stats.Notes) res.Warnings.Add(n);
+
+            Console.WriteLine("AiCad Beam Agent 0.2.0");
+            Console.WriteLine("الملف: " + dump.File + "  ·  نصوص: " + dump.Texts.Count + "  ·  خطوط: " + dump.Lines.Count
+                              + "  ·  بلوكات: " + stats.Inserts);
+            Console.WriteLine("الحالة: " + res.Status + "  ·  كمرات: " + res.Beams.Count
+                              + "  ·  وزن الحديد: " + Format.Kg(res.TotalWeightKg) + " كجم");
+            foreach (var b in res.Beams)
+                Console.WriteLine("  " + b.Mark + "  " + Format.Num(b.WidthMm / 10) + "×" + Format.Num(b.DepthMm / 10)
+                                  + "  بحر " + Format.Num(b.SpanMm / 1000) + " م  ·  علوي " + JoinBars(b.Top)
+                                  + "  ·  سفلي " + JoinBars(b.Bottom) + "  ·  " + b.Stirrup);
+            foreach (var w in res.Warnings) Console.WriteLine("  ! " + w);
+
+            string outPath;
+            if (opt.TryGetValue("out", out outPath)) File.WriteAllText(outPath, Io.ResultToJson(res).ToJson(true));
+            string csv;
+            if (opt.TryGetValue("csv", out csv)) WriteBbsCsv(res, csv);
+            if (!opt.ContainsKey("out") && !opt.ContainsKey("csv"))
+            {
+                var sidecar = Io.SidecarPath(dxf);
+                File.WriteAllText(Path.ChangeExtension(dxf, ".result.json"), Io.ResultToJson(res).ToJson(true));
+                WriteBbsCsv(res, Path.ChangeExtension(dxf, ".bbs.csv"));
+                Console.WriteLine("اتكتب: " + Path.ChangeExtension(dxf, ".result.json") + " و " + Path.ChangeExtension(dxf, ".bbs.csv"));
+            }
+            return res.Status == "error" ? 1 : 0;
+        }
+
+        private static string JoinBars(List<BarGroup> gs)
+        {
+            if (gs == null || gs.Count == 0) return "-";
+            var parts = new List<string>();
+            foreach (var g in gs) parts.Add(g.ToString());
+            return string.Join("+", parts.ToArray());
+        }
+
+        private static void WriteBbsCsv(AnalysisResult res, string path)
+        {
+            var sb = new System.Text.StringBuilder();
+            sb.AppendLine("الكمرة,الموقع,شكل السيخ,القطر,العدد,طول القص (مم),الطول الكلي (م),الوزن (كجم)");
+            foreach (var r in res.Bbs)
+                sb.AppendLine(string.Join(",", new[]
+                {
+                    r.Beam, r.Position, r.ShapeCode, "T" + Format.Dia(r.DiaMm),
+                    r.Count.ToString(), Format.Num(r.CutLengthMm), Format.Kg(r.TotalLengthM), Format.Kg(r.WeightKg)
+                }));
+            sb.AppendLine("الإجمالي,,,,,,," + Format.Kg(res.TotalWeightKg));
+            File.WriteAllText(path, sb.ToString(), new System.Text.UTF8Encoding(true));
         }
 
         private static int Questions()
