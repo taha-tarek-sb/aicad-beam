@@ -1,0 +1,8283 @@
+{
+  "file": "beam_schedule_ar.dxf",
+  "status": "ok",
+  "settingsPath": "/workspace/aicad-beam/samples/beam_schedule_ar.dxf.aicad.json",
+  "textCount": 60,
+  "lineCount": 17,
+  "pendingQuestions": [],
+  "warnings": [],
+  "log": [
+    "جدول: صف العنوان 3 · أعمدة: index, mark, b, h, top, bottom, stirrup, span",
+    "كمرات مقروءة: 6"
+  ],
+  "beams": [
+    {
+      "index": 1,
+      "mark": "B1",
+      "widthMm": 250,
+      "depthMm": 600,
+      "spanMm": 6000,
+      "spanFromTable": true,
+      "top": [
+        {
+          "count": 2,
+          "diaMm": 16,
+          "raw": "2T16"
+        }
+      ],
+      "bottom": [
+        {
+          "count": 3,
+          "diaMm": 16,
+          "raw": "3T16"
+        }
+      ],
+      "stirrup": {
+        "diaMm": 8,
+        "spacingMm": 150,
+        "parsed": true
+      },
+      "notes": "",
+      "warnings": []
+    },
+    {
+      "index": 2,
+      "mark": "B2",
+      "widthMm": 250,
+      "depthMm": 700,
+      "spanMm": 6500,
+      "spanFromTable": true,
+      "top": [
+        {
+          "count": 2,
+          "diaMm": 16,
+          "raw": "2T16"
+        }
+      ],
+      "bottom": [
+        {
+          "count": 4,
+          "diaMm": 16,
+          "raw": "4T16"
+        }
+      ],
+      "stirrup": {
+        "diaMm": 8,
+        "spacingMm": 150,
+        "parsed": true
+      },
+      "notes": "",
+      "warnings": []
+    },
+    {
+      "index": 3,
+      "mark": "B3",
+      "widthMm": 300,
+      "depthMm": 600,
+      "spanMm": 6000,
+      "spanFromTable": true,
+      "top": [
+        {
+          "count": 2,
+          "diaMm": 18,
+          "raw": "2T18"
+        }
+      ],
+      "bottom": [
+        {
+          "count": 3,
+          "diaMm": 18,
+          "raw": "3T18"
+        }
+      ],
+      "stirrup": {
+        "diaMm": 8,
+        "spacingMm": 200,
+        "parsed": true
+      },
+      "notes": "",
+      "warnings": []
+    },
+    {
+      "index": 4,
+      "mark": "B4",
+      "widthMm": 250,
+      "depthMm": 500,
+      "spanMm": 4500,
+      "spanFromTable": true,
+      "top": [
+        {
+          "count": 2,
+          "diaMm": 14,
+          "raw": "2T14"
+        }
+      ],
+      "bottom": [
+        {
+          "count": 2,
+          "diaMm": 14,
+          "raw": "2T14"
+        }
+      ],
+      "stirrup": {
+        "diaMm": 8,
+        "spacingMm": 200,
+        "parsed": true
+      },
+      "notes": "",
+      "warnings": []
+    },
+    {
+      "index": 5,
+      "mark": "B5",
+      "widthMm": 300,
+      "depthMm": 700,
+      "spanMm": 7000,
+      "spanFromTable": true,
+      "top": [
+        {
+          "count": 3,
+          "diaMm": 16,
+          "raw": "3T16"
+        }
+      ],
+      "bottom": [
+        {
+          "count": 4,
+          "diaMm": 16,
+          "raw": "4T16"
+        }
+      ],
+      "stirrup": {
+        "diaMm": 10,
+        "spacingMm": 150,
+        "parsed": true
+      },
+      "notes": "",
+      "warnings": []
+    },
+    {
+      "index": 6,
+      "mark": "B6",
+      "widthMm": 250,
+      "depthMm": 600,
+      "spanMm": 5000,
+      "spanFromTable": true,
+      "top": [
+        {
+          "count": 2,
+          "diaMm": 16,
+          "raw": "2T16"
+        }
+      ],
+      "bottom": [
+        {
+          "count": 2,
+          "diaMm": 16,
+          "raw": "2T16"
+        }
+      ],
+      "stirrup": {
+        "diaMm": 8,
+        "spacingMm": 150,
+        "parsed": true
+      },
+      "notes": "",
+      "warnings": []
+    }
+  ],
+  "bbs": [
+    {
+      "beam": "B1",
+      "position": "علوي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 2,
+      "diaMm": 16,
+      "cutLengthMm": 7280,
+      "totalLengthM": 14.56,
+      "weightKg": 23.008395061728393,
+      "member": "B1 علوي 2T16"
+    },
+    {
+      "beam": "B1",
+      "position": "سفلي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 3,
+      "diaMm": 16,
+      "cutLengthMm": 7280,
+      "totalLengthM": 21.84,
+      "weightKg": 34.51259259259259,
+      "member": "B1 سفلي 3T16"
+    },
+    {
+      "beam": "B1",
+      "position": "كانة",
+      "shapeCode": "S2",
+      "shapeName": "كانة مقفولة بخطافين ١٣٥°",
+      "count": 41,
+      "diaMm": 8,
+      "cutLengthMm": 1660,
+      "totalLengthM": 68.06,
+      "weightKg": 26.887901234567902,
+      "member": "B1 كانة T8@15"
+    },
+    {
+      "beam": "B2",
+      "position": "علوي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 2,
+      "diaMm": 16,
+      "cutLengthMm": 7780,
+      "totalLengthM": 15.56,
+      "weightKg": 24.58864197530864,
+      "member": "B2 علوي 2T16"
+    },
+    {
+      "beam": "B2",
+      "position": "سفلي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 4,
+      "diaMm": 16,
+      "cutLengthMm": 7780,
+      "totalLengthM": 31.12,
+      "weightKg": 49.17728395061728,
+      "member": "B2 سفلي 4T16"
+    },
+    {
+      "beam": "B2",
+      "position": "كانة",
+      "shapeCode": "S2",
+      "shapeName": "كانة مقفولة بخطافين ١٣٥°",
+      "count": 44,
+      "diaMm": 8,
+      "cutLengthMm": 1860,
+      "totalLengthM": 81.84,
+      "weightKg": 32.33185185185185,
+      "member": "B2 كانة T8@15"
+    },
+    {
+      "beam": "B3",
+      "position": "علوي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 2,
+      "diaMm": 18,
+      "cutLengthMm": 7440,
+      "totalLengthM": 14.88,
+      "weightKg": 29.76,
+      "member": "B3 علوي 2T18"
+    },
+    {
+      "beam": "B3",
+      "position": "سفلي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 3,
+      "diaMm": 18,
+      "cutLengthMm": 7440,
+      "totalLengthM": 22.32,
+      "weightKg": 44.64,
+      "member": "B3 سفلي 3T18"
+    },
+    {
+      "beam": "B3",
+      "position": "كانة",
+      "shapeCode": "S2",
+      "shapeName": "كانة مقفولة بخطافين ١٣٥°",
+      "count": 31,
+      "diaMm": 8,
+      "cutLengthMm": 1760,
+      "totalLengthM": 54.56,
+      "weightKg": 21.554567901234567,
+      "member": "B3 كانة T8@20"
+    },
+    {
+      "beam": "B4",
+      "position": "علوي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 2,
+      "diaMm": 14,
+      "cutLengthMm": 5620,
+      "totalLengthM": 11.24,
+      "weightKg": 13.599012345679013,
+      "member": "B4 علوي 2T14"
+    },
+    {
+      "beam": "B4",
+      "position": "سفلي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 2,
+      "diaMm": 14,
+      "cutLengthMm": 5620,
+      "totalLengthM": 11.24,
+      "weightKg": 13.599012345679013,
+      "member": "B4 سفلي 2T14"
+    },
+    {
+      "beam": "B4",
+      "position": "كانة",
+      "shapeCode": "S2",
+      "shapeName": "كانة مقفولة بخطافين ١٣٥°",
+      "count": 24,
+      "diaMm": 8,
+      "cutLengthMm": 1460,
+      "totalLengthM": 35.04,
+      "weightKg": 13.842962962962963,
+      "member": "B4 كانة T8@20"
+    },
+    {
+      "beam": "B5",
+      "position": "علوي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 3,
+      "diaMm": 16,
+      "cutLengthMm": 8280,
+      "totalLengthM": 24.839999999999996,
+      "weightKg": 39.25333333333332,
+      "member": "B5 علوي 3T16"
+    },
+    {
+      "beam": "B5",
+      "position": "سفلي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 4,
+      "diaMm": 16,
+      "cutLengthMm": 8280,
+      "totalLengthM": 33.12,
+      "weightKg": 52.337777777777774,
+      "member": "B5 سفلي 4T16"
+    },
+    {
+      "beam": "B5",
+      "position": "كانة",
+      "shapeCode": "S2",
+      "shapeName": "كانة مقفولة بخطافين ١٣٥°",
+      "count": 48,
+      "diaMm": 10,
+      "cutLengthMm": 2000,
+      "totalLengthM": 96,
+      "weightKg": 59.25925925925925,
+      "member": "B5 كانة T10@15"
+    },
+    {
+      "beam": "B6",
+      "position": "علوي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 2,
+      "diaMm": 16,
+      "cutLengthMm": 6280,
+      "totalLengthM": 12.56,
+      "weightKg": 19.8479012345679,
+      "member": "B6 علوي 2T16"
+    },
+    {
+      "beam": "B6",
+      "position": "سفلي",
+      "shapeCode": "S1",
+      "shapeName": "سيخ مستقيم",
+      "count": 2,
+      "diaMm": 16,
+      "cutLengthMm": 6280,
+      "totalLengthM": 12.56,
+      "weightKg": 19.8479012345679,
+      "member": "B6 سفلي 2T16"
+    },
+    {
+      "beam": "B6",
+      "position": "كانة",
+      "shapeCode": "S2",
+      "shapeName": "كانة مقفولة بخطافين ١٣٥°",
+      "count": 34,
+      "diaMm": 8,
+      "cutLengthMm": 1660,
+      "totalLengthM": 56.44,
+      "weightKg": 22.29728395061728,
+      "member": "B6 كانة T8@15"
+    }
+  ],
+  "totals": {
+    "weightKg": 540.3456790123456,
+    "lengthM": 617.78,
+    "pieces": 253
+  },
+  "drawing": {
+    "bounds": [
+      300,
+      -8290,
+      4930,
+      20
+    ],
+    "entities": [
+      {
+        "kind": "text",
+        "x": 300,
+        "y": -110,
+        "text": "شوب دروينج كمرات — AiCad Beam Agent",
+        "height": 130,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 300,
+        "y": -300,
+        "text": "ملف: beam_schedule_ar.dxf  ·  كمرات: 6  ·  وزن الحديد: 540.3 كجم",
+        "height": 65,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 300,
+        "y": -430,
+        "text": "MIT — مفتوح المصدر — كل الأرقام محسوبة من جدول الكمرات المقروء من اللوحة",
+        "height": 55,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4200,
+            -1750
+          ],
+          [
+            4450,
+            -1750
+          ],
+          [
+            4450,
+            -1150
+          ],
+          [
+            4200,
+            -1150
+          ],
+          [
+            4200,
+            -1750
+          ]
+        ]
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4225,
+            -1725
+          ],
+          [
+            4425,
+            -1725
+          ],
+          [
+            4425,
+            -1175
+          ],
+          [
+            4225,
+            -1175
+          ],
+          [
+            4225,
+            -1725
+          ]
+        ]
+      },
+      {
+        "kind": "circle",
+        "x": 4233,
+        "y": -1183,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4417,
+        "y": -1183,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4233,
+        "y": -1717,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4325,
+        "y": -1717,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4417,
+        "y": -1717,
+        "r": 8
+      },
+      {
+        "kind": "text",
+        "x": 4325,
+        "y": -890,
+        "text": "B1  25×60",
+        "height": 70,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 4325,
+        "y": -1010,
+        "text": "2T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 4325,
+        "y": -1900,
+        "text": "3T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 4580,
+        "y": -1390,
+        "text": "T8@15",
+        "height": 55,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 4580,
+        "y": -1510,
+        "text": "بحر 600 سم",
+        "height": 50,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2900,
+            -1750
+          ],
+          [
+            3150,
+            -1750
+          ],
+          [
+            3150,
+            -1050
+          ],
+          [
+            2900,
+            -1050
+          ],
+          [
+            2900,
+            -1750
+          ]
+        ]
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2925,
+            -1725
+          ],
+          [
+            3125,
+            -1725
+          ],
+          [
+            3125,
+            -1075
+          ],
+          [
+            2925,
+            -1075
+          ],
+          [
+            2925,
+            -1725
+          ]
+        ]
+      },
+      {
+        "kind": "circle",
+        "x": 2933,
+        "y": -1083,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 3117,
+        "y": -1083,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 2933,
+        "y": -1717,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 2994.3333333333335,
+        "y": -1717,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 3055.6666666666665,
+        "y": -1717,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 3117,
+        "y": -1717,
+        "r": 8
+      },
+      {
+        "kind": "text",
+        "x": 3025,
+        "y": -790,
+        "text": "B2  25×70",
+        "height": 70,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 3025,
+        "y": -910,
+        "text": "2T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 3025,
+        "y": -1900,
+        "text": "4T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 3280,
+        "y": -1340,
+        "text": "T8@15",
+        "height": 55,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 3280,
+        "y": -1460,
+        "text": "بحر 650 سم",
+        "height": 50,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1600,
+            -1750
+          ],
+          [
+            1900,
+            -1750
+          ],
+          [
+            1900,
+            -1150
+          ],
+          [
+            1600,
+            -1150
+          ],
+          [
+            1600,
+            -1750
+          ]
+        ]
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1625,
+            -1725
+          ],
+          [
+            1875,
+            -1725
+          ],
+          [
+            1875,
+            -1175
+          ],
+          [
+            1625,
+            -1175
+          ],
+          [
+            1625,
+            -1725
+          ]
+        ]
+      },
+      {
+        "kind": "circle",
+        "x": 1634,
+        "y": -1184,
+        "r": 9
+      },
+      {
+        "kind": "circle",
+        "x": 1866,
+        "y": -1184,
+        "r": 9
+      },
+      {
+        "kind": "circle",
+        "x": 1634,
+        "y": -1716,
+        "r": 9
+      },
+      {
+        "kind": "circle",
+        "x": 1750,
+        "y": -1716,
+        "r": 9
+      },
+      {
+        "kind": "circle",
+        "x": 1866,
+        "y": -1716,
+        "r": 9
+      },
+      {
+        "kind": "text",
+        "x": 1750,
+        "y": -890,
+        "text": "B3  30×60",
+        "height": 70,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 1750,
+        "y": -1010,
+        "text": "2T18",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 1750,
+        "y": -1900,
+        "text": "3T18",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 2030,
+        "y": -1390,
+        "text": "T8@20",
+        "height": 55,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 2030,
+        "y": -1510,
+        "text": "بحر 600 سم",
+        "height": 50,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -1750
+          ],
+          [
+            550,
+            -1750
+          ],
+          [
+            550,
+            -1250
+          ],
+          [
+            300,
+            -1250
+          ],
+          [
+            300,
+            -1750
+          ]
+        ]
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            325,
+            -1725
+          ],
+          [
+            525,
+            -1725
+          ],
+          [
+            525,
+            -1275
+          ],
+          [
+            325,
+            -1275
+          ],
+          [
+            325,
+            -1725
+          ]
+        ]
+      },
+      {
+        "kind": "circle",
+        "x": 332,
+        "y": -1282,
+        "r": 7
+      },
+      {
+        "kind": "circle",
+        "x": 518,
+        "y": -1282,
+        "r": 7
+      },
+      {
+        "kind": "circle",
+        "x": 332,
+        "y": -1718,
+        "r": 7
+      },
+      {
+        "kind": "circle",
+        "x": 518,
+        "y": -1718,
+        "r": 7
+      },
+      {
+        "kind": "text",
+        "x": 425,
+        "y": -990,
+        "text": "B4  25×50",
+        "height": 70,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 425,
+        "y": -1110,
+        "text": "2T14",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 425,
+        "y": -1900,
+        "text": "2T14",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 680,
+        "y": -1440,
+        "text": "T8@20",
+        "height": 55,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 680,
+        "y": -1560,
+        "text": "بحر 450 سم",
+        "height": 50,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4200,
+            -3250
+          ],
+          [
+            4500,
+            -3250
+          ],
+          [
+            4500,
+            -2550
+          ],
+          [
+            4200,
+            -2550
+          ],
+          [
+            4200,
+            -3250
+          ]
+        ]
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4225,
+            -3225
+          ],
+          [
+            4475,
+            -3225
+          ],
+          [
+            4475,
+            -2575
+          ],
+          [
+            4225,
+            -2575
+          ],
+          [
+            4225,
+            -3225
+          ]
+        ]
+      },
+      {
+        "kind": "circle",
+        "x": 4233,
+        "y": -2583,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4350,
+        "y": -2583,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4467,
+        "y": -2583,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4233,
+        "y": -3217,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4311,
+        "y": -3217,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4389,
+        "y": -3217,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 4467,
+        "y": -3217,
+        "r": 8
+      },
+      {
+        "kind": "text",
+        "x": 4350,
+        "y": -2290,
+        "text": "B5  30×70",
+        "height": 70,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 4350,
+        "y": -2410,
+        "text": "3T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 4350,
+        "y": -3400,
+        "text": "4T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 4630,
+        "y": -2840,
+        "text": "T10@15",
+        "height": 55,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 4630,
+        "y": -2960,
+        "text": "بحر 700 سم",
+        "height": 50,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2900,
+            -3250
+          ],
+          [
+            3150,
+            -3250
+          ],
+          [
+            3150,
+            -2650
+          ],
+          [
+            2900,
+            -2650
+          ],
+          [
+            2900,
+            -3250
+          ]
+        ]
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2925,
+            -3225
+          ],
+          [
+            3125,
+            -3225
+          ],
+          [
+            3125,
+            -2675
+          ],
+          [
+            2925,
+            -2675
+          ],
+          [
+            2925,
+            -3225
+          ]
+        ]
+      },
+      {
+        "kind": "circle",
+        "x": 2933,
+        "y": -2683,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 3117,
+        "y": -2683,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 2933,
+        "y": -3217,
+        "r": 8
+      },
+      {
+        "kind": "circle",
+        "x": 3117,
+        "y": -3217,
+        "r": 8
+      },
+      {
+        "kind": "text",
+        "x": 3025,
+        "y": -2390,
+        "text": "B6  25×60",
+        "height": 70,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 3025,
+        "y": -2510,
+        "text": "2T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 3025,
+        "y": -3400,
+        "text": "2T16",
+        "height": 60,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 3280,
+        "y": -2890,
+        "text": "T8@15",
+        "height": 55,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 3280,
+        "y": -3010,
+        "text": "بحر 500 سم",
+        "height": 50,
+        "align": "left"
+      },
+      {
+        "kind": "text",
+        "x": 300,
+        "y": -3980,
+        "text": "جدول الكمرات المقروء من اللوحة",
+        "height": 70,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -4120
+          ],
+          [
+            940,
+            -4120
+          ],
+          [
+            940,
+            -4310
+          ],
+          [
+            300,
+            -4310
+          ],
+          [
+            300,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 620,
+        "y": -4242.5,
+        "text": "وزن الحديد (كجم)",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            940,
+            -4120
+          ],
+          [
+            1340,
+            -4120
+          ],
+          [
+            1340,
+            -4310
+          ],
+          [
+            940,
+            -4310
+          ],
+          [
+            940,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1140,
+        "y": -4242.5,
+        "text": "عدد الكانات",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1340,
+            -4120
+          ],
+          [
+            1680,
+            -4120
+          ],
+          [
+            1680,
+            -4310
+          ],
+          [
+            1340,
+            -4310
+          ],
+          [
+            1340,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1510,
+        "y": -4242.5,
+        "text": "البحر (سم)",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1680,
+            -4120
+          ],
+          [
+            2000,
+            -4120
+          ],
+          [
+            2000,
+            -4310
+          ],
+          [
+            1680,
+            -4310
+          ],
+          [
+            1680,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1840,
+        "y": -4242.5,
+        "text": "الكانات",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2000,
+            -4120
+          ],
+          [
+            2620,
+            -4120
+          ],
+          [
+            2620,
+            -4310
+          ],
+          [
+            2000,
+            -4310
+          ],
+          [
+            2000,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2310,
+        "y": -4242.5,
+        "text": "التسليح السفلي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2620,
+            -4120
+          ],
+          [
+            3240,
+            -4120
+          ],
+          [
+            3240,
+            -4310
+          ],
+          [
+            2620,
+            -4310
+          ],
+          [
+            2620,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2930,
+        "y": -4242.5,
+        "text": "التسليح العلوي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3240,
+            -4120
+          ],
+          [
+            3800,
+            -4120
+          ],
+          [
+            3800,
+            -4310
+          ],
+          [
+            3240,
+            -4310
+          ],
+          [
+            3240,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3520,
+        "y": -4242.5,
+        "text": "العرض×العمق (سم)",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3800,
+            -4120
+          ],
+          [
+            4060,
+            -4120
+          ],
+          [
+            4060,
+            -4310
+          ],
+          [
+            3800,
+            -4310
+          ],
+          [
+            3800,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3930,
+        "y": -4242.5,
+        "text": "الكمرة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4060,
+            -4120
+          ],
+          [
+            4180,
+            -4120
+          ],
+          [
+            4180,
+            -4310
+          ],
+          [
+            4060,
+            -4310
+          ],
+          [
+            4060,
+            -4120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 4120,
+        "y": -4242.5,
+        "text": "م",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -4310
+          ],
+          [
+            940,
+            -4310
+          ],
+          [
+            940,
+            -4440
+          ],
+          [
+            300,
+            -4440
+          ],
+          [
+            300,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 620,
+        "y": -4402.5,
+        "text": "84.4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            940,
+            -4310
+          ],
+          [
+            1340,
+            -4310
+          ],
+          [
+            1340,
+            -4440
+          ],
+          [
+            940,
+            -4440
+          ],
+          [
+            940,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1140,
+        "y": -4402.5,
+        "text": "41",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1340,
+            -4310
+          ],
+          [
+            1680,
+            -4310
+          ],
+          [
+            1680,
+            -4440
+          ],
+          [
+            1340,
+            -4440
+          ],
+          [
+            1340,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1510,
+        "y": -4402.5,
+        "text": "600",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1680,
+            -4310
+          ],
+          [
+            2000,
+            -4310
+          ],
+          [
+            2000,
+            -4440
+          ],
+          [
+            1680,
+            -4440
+          ],
+          [
+            1680,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1840,
+        "y": -4402.5,
+        "text": "T8@15",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2000,
+            -4310
+          ],
+          [
+            2620,
+            -4310
+          ],
+          [
+            2620,
+            -4440
+          ],
+          [
+            2000,
+            -4440
+          ],
+          [
+            2000,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2310,
+        "y": -4402.5,
+        "text": "3T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2620,
+            -4310
+          ],
+          [
+            3240,
+            -4310
+          ],
+          [
+            3240,
+            -4440
+          ],
+          [
+            2620,
+            -4440
+          ],
+          [
+            2620,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2930,
+        "y": -4402.5,
+        "text": "2T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3240,
+            -4310
+          ],
+          [
+            3800,
+            -4310
+          ],
+          [
+            3800,
+            -4440
+          ],
+          [
+            3240,
+            -4440
+          ],
+          [
+            3240,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3520,
+        "y": -4402.5,
+        "text": "25×60",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3800,
+            -4310
+          ],
+          [
+            4060,
+            -4310
+          ],
+          [
+            4060,
+            -4440
+          ],
+          [
+            3800,
+            -4440
+          ],
+          [
+            3800,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3930,
+        "y": -4402.5,
+        "text": "B1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4060,
+            -4310
+          ],
+          [
+            4180,
+            -4310
+          ],
+          [
+            4180,
+            -4440
+          ],
+          [
+            4060,
+            -4440
+          ],
+          [
+            4060,
+            -4310
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 4120,
+        "y": -4402.5,
+        "text": "1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -4440
+          ],
+          [
+            940,
+            -4440
+          ],
+          [
+            940,
+            -4570
+          ],
+          [
+            300,
+            -4570
+          ],
+          [
+            300,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 620,
+        "y": -4532.5,
+        "text": "106.1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            940,
+            -4440
+          ],
+          [
+            1340,
+            -4440
+          ],
+          [
+            1340,
+            -4570
+          ],
+          [
+            940,
+            -4570
+          ],
+          [
+            940,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1140,
+        "y": -4532.5,
+        "text": "44",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1340,
+            -4440
+          ],
+          [
+            1680,
+            -4440
+          ],
+          [
+            1680,
+            -4570
+          ],
+          [
+            1340,
+            -4570
+          ],
+          [
+            1340,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1510,
+        "y": -4532.5,
+        "text": "650",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1680,
+            -4440
+          ],
+          [
+            2000,
+            -4440
+          ],
+          [
+            2000,
+            -4570
+          ],
+          [
+            1680,
+            -4570
+          ],
+          [
+            1680,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1840,
+        "y": -4532.5,
+        "text": "T8@15",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2000,
+            -4440
+          ],
+          [
+            2620,
+            -4440
+          ],
+          [
+            2620,
+            -4570
+          ],
+          [
+            2000,
+            -4570
+          ],
+          [
+            2000,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2310,
+        "y": -4532.5,
+        "text": "4T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2620,
+            -4440
+          ],
+          [
+            3240,
+            -4440
+          ],
+          [
+            3240,
+            -4570
+          ],
+          [
+            2620,
+            -4570
+          ],
+          [
+            2620,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2930,
+        "y": -4532.5,
+        "text": "2T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3240,
+            -4440
+          ],
+          [
+            3800,
+            -4440
+          ],
+          [
+            3800,
+            -4570
+          ],
+          [
+            3240,
+            -4570
+          ],
+          [
+            3240,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3520,
+        "y": -4532.5,
+        "text": "25×70",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3800,
+            -4440
+          ],
+          [
+            4060,
+            -4440
+          ],
+          [
+            4060,
+            -4570
+          ],
+          [
+            3800,
+            -4570
+          ],
+          [
+            3800,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3930,
+        "y": -4532.5,
+        "text": "B2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4060,
+            -4440
+          ],
+          [
+            4180,
+            -4440
+          ],
+          [
+            4180,
+            -4570
+          ],
+          [
+            4060,
+            -4570
+          ],
+          [
+            4060,
+            -4440
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 4120,
+        "y": -4532.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -4570
+          ],
+          [
+            940,
+            -4570
+          ],
+          [
+            940,
+            -4700
+          ],
+          [
+            300,
+            -4700
+          ],
+          [
+            300,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 620,
+        "y": -4662.5,
+        "text": "96",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            940,
+            -4570
+          ],
+          [
+            1340,
+            -4570
+          ],
+          [
+            1340,
+            -4700
+          ],
+          [
+            940,
+            -4700
+          ],
+          [
+            940,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1140,
+        "y": -4662.5,
+        "text": "31",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1340,
+            -4570
+          ],
+          [
+            1680,
+            -4570
+          ],
+          [
+            1680,
+            -4700
+          ],
+          [
+            1340,
+            -4700
+          ],
+          [
+            1340,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1510,
+        "y": -4662.5,
+        "text": "600",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1680,
+            -4570
+          ],
+          [
+            2000,
+            -4570
+          ],
+          [
+            2000,
+            -4700
+          ],
+          [
+            1680,
+            -4700
+          ],
+          [
+            1680,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1840,
+        "y": -4662.5,
+        "text": "T8@20",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2000,
+            -4570
+          ],
+          [
+            2620,
+            -4570
+          ],
+          [
+            2620,
+            -4700
+          ],
+          [
+            2000,
+            -4700
+          ],
+          [
+            2000,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2310,
+        "y": -4662.5,
+        "text": "3T18",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2620,
+            -4570
+          ],
+          [
+            3240,
+            -4570
+          ],
+          [
+            3240,
+            -4700
+          ],
+          [
+            2620,
+            -4700
+          ],
+          [
+            2620,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2930,
+        "y": -4662.5,
+        "text": "2T18",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3240,
+            -4570
+          ],
+          [
+            3800,
+            -4570
+          ],
+          [
+            3800,
+            -4700
+          ],
+          [
+            3240,
+            -4700
+          ],
+          [
+            3240,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3520,
+        "y": -4662.5,
+        "text": "30×60",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3800,
+            -4570
+          ],
+          [
+            4060,
+            -4570
+          ],
+          [
+            4060,
+            -4700
+          ],
+          [
+            3800,
+            -4700
+          ],
+          [
+            3800,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3930,
+        "y": -4662.5,
+        "text": "B3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4060,
+            -4570
+          ],
+          [
+            4180,
+            -4570
+          ],
+          [
+            4180,
+            -4700
+          ],
+          [
+            4060,
+            -4700
+          ],
+          [
+            4060,
+            -4570
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 4120,
+        "y": -4662.5,
+        "text": "3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -4700
+          ],
+          [
+            940,
+            -4700
+          ],
+          [
+            940,
+            -4830
+          ],
+          [
+            300,
+            -4830
+          ],
+          [
+            300,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 620,
+        "y": -4792.5,
+        "text": "41",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            940,
+            -4700
+          ],
+          [
+            1340,
+            -4700
+          ],
+          [
+            1340,
+            -4830
+          ],
+          [
+            940,
+            -4830
+          ],
+          [
+            940,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1140,
+        "y": -4792.5,
+        "text": "24",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1340,
+            -4700
+          ],
+          [
+            1680,
+            -4700
+          ],
+          [
+            1680,
+            -4830
+          ],
+          [
+            1340,
+            -4830
+          ],
+          [
+            1340,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1510,
+        "y": -4792.5,
+        "text": "450",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1680,
+            -4700
+          ],
+          [
+            2000,
+            -4700
+          ],
+          [
+            2000,
+            -4830
+          ],
+          [
+            1680,
+            -4830
+          ],
+          [
+            1680,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1840,
+        "y": -4792.5,
+        "text": "T8@20",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2000,
+            -4700
+          ],
+          [
+            2620,
+            -4700
+          ],
+          [
+            2620,
+            -4830
+          ],
+          [
+            2000,
+            -4830
+          ],
+          [
+            2000,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2310,
+        "y": -4792.5,
+        "text": "2T14",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2620,
+            -4700
+          ],
+          [
+            3240,
+            -4700
+          ],
+          [
+            3240,
+            -4830
+          ],
+          [
+            2620,
+            -4830
+          ],
+          [
+            2620,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2930,
+        "y": -4792.5,
+        "text": "2T14",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3240,
+            -4700
+          ],
+          [
+            3800,
+            -4700
+          ],
+          [
+            3800,
+            -4830
+          ],
+          [
+            3240,
+            -4830
+          ],
+          [
+            3240,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3520,
+        "y": -4792.5,
+        "text": "25×50",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3800,
+            -4700
+          ],
+          [
+            4060,
+            -4700
+          ],
+          [
+            4060,
+            -4830
+          ],
+          [
+            3800,
+            -4830
+          ],
+          [
+            3800,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3930,
+        "y": -4792.5,
+        "text": "B4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4060,
+            -4700
+          ],
+          [
+            4180,
+            -4700
+          ],
+          [
+            4180,
+            -4830
+          ],
+          [
+            4060,
+            -4830
+          ],
+          [
+            4060,
+            -4700
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 4120,
+        "y": -4792.5,
+        "text": "4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -4830
+          ],
+          [
+            940,
+            -4830
+          ],
+          [
+            940,
+            -4960
+          ],
+          [
+            300,
+            -4960
+          ],
+          [
+            300,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 620,
+        "y": -4922.5,
+        "text": "150.9",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            940,
+            -4830
+          ],
+          [
+            1340,
+            -4830
+          ],
+          [
+            1340,
+            -4960
+          ],
+          [
+            940,
+            -4960
+          ],
+          [
+            940,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1140,
+        "y": -4922.5,
+        "text": "48",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1340,
+            -4830
+          ],
+          [
+            1680,
+            -4830
+          ],
+          [
+            1680,
+            -4960
+          ],
+          [
+            1340,
+            -4960
+          ],
+          [
+            1340,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1510,
+        "y": -4922.5,
+        "text": "700",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1680,
+            -4830
+          ],
+          [
+            2000,
+            -4830
+          ],
+          [
+            2000,
+            -4960
+          ],
+          [
+            1680,
+            -4960
+          ],
+          [
+            1680,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1840,
+        "y": -4922.5,
+        "text": "T10@15",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2000,
+            -4830
+          ],
+          [
+            2620,
+            -4830
+          ],
+          [
+            2620,
+            -4960
+          ],
+          [
+            2000,
+            -4960
+          ],
+          [
+            2000,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2310,
+        "y": -4922.5,
+        "text": "4T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2620,
+            -4830
+          ],
+          [
+            3240,
+            -4830
+          ],
+          [
+            3240,
+            -4960
+          ],
+          [
+            2620,
+            -4960
+          ],
+          [
+            2620,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2930,
+        "y": -4922.5,
+        "text": "3T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3240,
+            -4830
+          ],
+          [
+            3800,
+            -4830
+          ],
+          [
+            3800,
+            -4960
+          ],
+          [
+            3240,
+            -4960
+          ],
+          [
+            3240,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3520,
+        "y": -4922.5,
+        "text": "30×70",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3800,
+            -4830
+          ],
+          [
+            4060,
+            -4830
+          ],
+          [
+            4060,
+            -4960
+          ],
+          [
+            3800,
+            -4960
+          ],
+          [
+            3800,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3930,
+        "y": -4922.5,
+        "text": "B5",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4060,
+            -4830
+          ],
+          [
+            4180,
+            -4830
+          ],
+          [
+            4180,
+            -4960
+          ],
+          [
+            4060,
+            -4960
+          ],
+          [
+            4060,
+            -4830
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 4120,
+        "y": -4922.5,
+        "text": "5",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -4960
+          ],
+          [
+            940,
+            -4960
+          ],
+          [
+            940,
+            -5090
+          ],
+          [
+            300,
+            -5090
+          ],
+          [
+            300,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 620,
+        "y": -5052.5,
+        "text": "62",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            940,
+            -4960
+          ],
+          [
+            1340,
+            -4960
+          ],
+          [
+            1340,
+            -5090
+          ],
+          [
+            940,
+            -5090
+          ],
+          [
+            940,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1140,
+        "y": -5052.5,
+        "text": "34",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1340,
+            -4960
+          ],
+          [
+            1680,
+            -4960
+          ],
+          [
+            1680,
+            -5090
+          ],
+          [
+            1340,
+            -5090
+          ],
+          [
+            1340,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1510,
+        "y": -5052.5,
+        "text": "500",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1680,
+            -4960
+          ],
+          [
+            2000,
+            -4960
+          ],
+          [
+            2000,
+            -5090
+          ],
+          [
+            1680,
+            -5090
+          ],
+          [
+            1680,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1840,
+        "y": -5052.5,
+        "text": "T8@15",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2000,
+            -4960
+          ],
+          [
+            2620,
+            -4960
+          ],
+          [
+            2620,
+            -5090
+          ],
+          [
+            2000,
+            -5090
+          ],
+          [
+            2000,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2310,
+        "y": -5052.5,
+        "text": "2T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2620,
+            -4960
+          ],
+          [
+            3240,
+            -4960
+          ],
+          [
+            3240,
+            -5090
+          ],
+          [
+            2620,
+            -5090
+          ],
+          [
+            2620,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2930,
+        "y": -5052.5,
+        "text": "2T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3240,
+            -4960
+          ],
+          [
+            3800,
+            -4960
+          ],
+          [
+            3800,
+            -5090
+          ],
+          [
+            3240,
+            -5090
+          ],
+          [
+            3240,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3520,
+        "y": -5052.5,
+        "text": "25×60",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3800,
+            -4960
+          ],
+          [
+            4060,
+            -4960
+          ],
+          [
+            4060,
+            -5090
+          ],
+          [
+            3800,
+            -5090
+          ],
+          [
+            3800,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3930,
+        "y": -5052.5,
+        "text": "B6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            4060,
+            -4960
+          ],
+          [
+            4180,
+            -4960
+          ],
+          [
+            4180,
+            -5090
+          ],
+          [
+            4060,
+            -5090
+          ],
+          [
+            4060,
+            -4960
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 4120,
+        "y": -5052.5,
+        "text": "6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "text",
+        "x": 300,
+        "y": -5620,
+        "text": "جدول تسليح الكمرات (BBS)",
+        "height": 70,
+        "align": "left"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -5760
+          ],
+          [
+            700,
+            -5760
+          ],
+          [
+            700,
+            -5950
+          ],
+          [
+            300,
+            -5950
+          ],
+          [
+            300,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -5882.5,
+        "text": "الوزن (كجم)",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -5760
+          ],
+          [
+            1220,
+            -5760
+          ],
+          [
+            1220,
+            -5950
+          ],
+          [
+            700,
+            -5950
+          ],
+          [
+            700,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -5882.5,
+        "text": "الطول الكلي (م)",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -5760
+          ],
+          [
+            1670,
+            -5760
+          ],
+          [
+            1670,
+            -5950
+          ],
+          [
+            1220,
+            -5950
+          ],
+          [
+            1220,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -5882.5,
+        "text": "طول القص (مم)",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -5760
+          ],
+          [
+            1870,
+            -5760
+          ],
+          [
+            1870,
+            -5950
+          ],
+          [
+            1670,
+            -5950
+          ],
+          [
+            1670,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -5882.5,
+        "text": "العدد",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -5760
+          ],
+          [
+            2070,
+            -5760
+          ],
+          [
+            2070,
+            -5950
+          ],
+          [
+            1870,
+            -5950
+          ],
+          [
+            1870,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -5882.5,
+        "text": "القطر",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -5760
+          ],
+          [
+            2970,
+            -5760
+          ],
+          [
+            2970,
+            -5950
+          ],
+          [
+            2070,
+            -5950
+          ],
+          [
+            2070,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -5882.5,
+        "text": "شكل السيخ",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -5760
+          ],
+          [
+            3210,
+            -5760
+          ],
+          [
+            3210,
+            -5950
+          ],
+          [
+            2970,
+            -5950
+          ],
+          [
+            2970,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -5882.5,
+        "text": "الموقع",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -5760
+          ],
+          [
+            3470,
+            -5760
+          ],
+          [
+            3470,
+            -5950
+          ],
+          [
+            3210,
+            -5950
+          ],
+          [
+            3210,
+            -5760
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -5882.5,
+        "text": "الكمرة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -5950
+          ],
+          [
+            700,
+            -5950
+          ],
+          [
+            700,
+            -6080
+          ],
+          [
+            300,
+            -6080
+          ],
+          [
+            300,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6042.5,
+        "text": "23",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -5950
+          ],
+          [
+            1220,
+            -5950
+          ],
+          [
+            1220,
+            -6080
+          ],
+          [
+            700,
+            -6080
+          ],
+          [
+            700,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6042.5,
+        "text": "14.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -5950
+          ],
+          [
+            1670,
+            -5950
+          ],
+          [
+            1670,
+            -6080
+          ],
+          [
+            1220,
+            -6080
+          ],
+          [
+            1220,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6042.5,
+        "text": "7280",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -5950
+          ],
+          [
+            1870,
+            -5950
+          ],
+          [
+            1870,
+            -6080
+          ],
+          [
+            1670,
+            -6080
+          ],
+          [
+            1670,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6042.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -5950
+          ],
+          [
+            2070,
+            -5950
+          ],
+          [
+            2070,
+            -6080
+          ],
+          [
+            1870,
+            -6080
+          ],
+          [
+            1870,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6042.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -5950
+          ],
+          [
+            2970,
+            -5950
+          ],
+          [
+            2970,
+            -6080
+          ],
+          [
+            2070,
+            -6080
+          ],
+          [
+            2070,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6042.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -5950
+          ],
+          [
+            3210,
+            -5950
+          ],
+          [
+            3210,
+            -6080
+          ],
+          [
+            2970,
+            -6080
+          ],
+          [
+            2970,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6042.5,
+        "text": "علوي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -5950
+          ],
+          [
+            3470,
+            -5950
+          ],
+          [
+            3470,
+            -6080
+          ],
+          [
+            3210,
+            -6080
+          ],
+          [
+            3210,
+            -5950
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6042.5,
+        "text": "B1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6080
+          ],
+          [
+            700,
+            -6080
+          ],
+          [
+            700,
+            -6210
+          ],
+          [
+            300,
+            -6210
+          ],
+          [
+            300,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6172.5,
+        "text": "34.5",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6080
+          ],
+          [
+            1220,
+            -6080
+          ],
+          [
+            1220,
+            -6210
+          ],
+          [
+            700,
+            -6210
+          ],
+          [
+            700,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6172.5,
+        "text": "21.8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6080
+          ],
+          [
+            1670,
+            -6080
+          ],
+          [
+            1670,
+            -6210
+          ],
+          [
+            1220,
+            -6210
+          ],
+          [
+            1220,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6172.5,
+        "text": "7280",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6080
+          ],
+          [
+            1870,
+            -6080
+          ],
+          [
+            1870,
+            -6210
+          ],
+          [
+            1670,
+            -6210
+          ],
+          [
+            1670,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6172.5,
+        "text": "3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6080
+          ],
+          [
+            2070,
+            -6080
+          ],
+          [
+            2070,
+            -6210
+          ],
+          [
+            1870,
+            -6210
+          ],
+          [
+            1870,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6172.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6080
+          ],
+          [
+            2970,
+            -6080
+          ],
+          [
+            2970,
+            -6210
+          ],
+          [
+            2070,
+            -6210
+          ],
+          [
+            2070,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6172.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6080
+          ],
+          [
+            3210,
+            -6080
+          ],
+          [
+            3210,
+            -6210
+          ],
+          [
+            2970,
+            -6210
+          ],
+          [
+            2970,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6172.5,
+        "text": "سفلي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6080
+          ],
+          [
+            3470,
+            -6080
+          ],
+          [
+            3470,
+            -6210
+          ],
+          [
+            3210,
+            -6210
+          ],
+          [
+            3210,
+            -6080
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6172.5,
+        "text": "B1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6210
+          ],
+          [
+            700,
+            -6210
+          ],
+          [
+            700,
+            -6340
+          ],
+          [
+            300,
+            -6340
+          ],
+          [
+            300,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6302.5,
+        "text": "26.9",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6210
+          ],
+          [
+            1220,
+            -6210
+          ],
+          [
+            1220,
+            -6340
+          ],
+          [
+            700,
+            -6340
+          ],
+          [
+            700,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6302.5,
+        "text": "68.1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6210
+          ],
+          [
+            1670,
+            -6210
+          ],
+          [
+            1670,
+            -6340
+          ],
+          [
+            1220,
+            -6340
+          ],
+          [
+            1220,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6302.5,
+        "text": "1660",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6210
+          ],
+          [
+            1870,
+            -6210
+          ],
+          [
+            1870,
+            -6340
+          ],
+          [
+            1670,
+            -6340
+          ],
+          [
+            1670,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6302.5,
+        "text": "41",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6210
+          ],
+          [
+            2070,
+            -6210
+          ],
+          [
+            2070,
+            -6340
+          ],
+          [
+            1870,
+            -6340
+          ],
+          [
+            1870,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6302.5,
+        "text": "T8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6210
+          ],
+          [
+            2970,
+            -6210
+          ],
+          [
+            2970,
+            -6340
+          ],
+          [
+            2070,
+            -6340
+          ],
+          [
+            2070,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6302.5,
+        "text": "S2 كانة مقفولة بخطافين ١٣٥°",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6210
+          ],
+          [
+            3210,
+            -6210
+          ],
+          [
+            3210,
+            -6340
+          ],
+          [
+            2970,
+            -6340
+          ],
+          [
+            2970,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6302.5,
+        "text": "كانة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6210
+          ],
+          [
+            3470,
+            -6210
+          ],
+          [
+            3470,
+            -6340
+          ],
+          [
+            3210,
+            -6340
+          ],
+          [
+            3210,
+            -6210
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6302.5,
+        "text": "B1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6340
+          ],
+          [
+            700,
+            -6340
+          ],
+          [
+            700,
+            -6470
+          ],
+          [
+            300,
+            -6470
+          ],
+          [
+            300,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6432.5,
+        "text": "24.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6340
+          ],
+          [
+            1220,
+            -6340
+          ],
+          [
+            1220,
+            -6470
+          ],
+          [
+            700,
+            -6470
+          ],
+          [
+            700,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6432.5,
+        "text": "15.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6340
+          ],
+          [
+            1670,
+            -6340
+          ],
+          [
+            1670,
+            -6470
+          ],
+          [
+            1220,
+            -6470
+          ],
+          [
+            1220,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6432.5,
+        "text": "7780",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6340
+          ],
+          [
+            1870,
+            -6340
+          ],
+          [
+            1870,
+            -6470
+          ],
+          [
+            1670,
+            -6470
+          ],
+          [
+            1670,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6432.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6340
+          ],
+          [
+            2070,
+            -6340
+          ],
+          [
+            2070,
+            -6470
+          ],
+          [
+            1870,
+            -6470
+          ],
+          [
+            1870,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6432.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6340
+          ],
+          [
+            2970,
+            -6340
+          ],
+          [
+            2970,
+            -6470
+          ],
+          [
+            2070,
+            -6470
+          ],
+          [
+            2070,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6432.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6340
+          ],
+          [
+            3210,
+            -6340
+          ],
+          [
+            3210,
+            -6470
+          ],
+          [
+            2970,
+            -6470
+          ],
+          [
+            2970,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6432.5,
+        "text": "علوي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6340
+          ],
+          [
+            3470,
+            -6340
+          ],
+          [
+            3470,
+            -6470
+          ],
+          [
+            3210,
+            -6470
+          ],
+          [
+            3210,
+            -6340
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6432.5,
+        "text": "B2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6470
+          ],
+          [
+            700,
+            -6470
+          ],
+          [
+            700,
+            -6600
+          ],
+          [
+            300,
+            -6600
+          ],
+          [
+            300,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6562.5,
+        "text": "49.2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6470
+          ],
+          [
+            1220,
+            -6470
+          ],
+          [
+            1220,
+            -6600
+          ],
+          [
+            700,
+            -6600
+          ],
+          [
+            700,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6562.5,
+        "text": "31.1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6470
+          ],
+          [
+            1670,
+            -6470
+          ],
+          [
+            1670,
+            -6600
+          ],
+          [
+            1220,
+            -6600
+          ],
+          [
+            1220,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6562.5,
+        "text": "7780",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6470
+          ],
+          [
+            1870,
+            -6470
+          ],
+          [
+            1870,
+            -6600
+          ],
+          [
+            1670,
+            -6600
+          ],
+          [
+            1670,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6562.5,
+        "text": "4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6470
+          ],
+          [
+            2070,
+            -6470
+          ],
+          [
+            2070,
+            -6600
+          ],
+          [
+            1870,
+            -6600
+          ],
+          [
+            1870,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6562.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6470
+          ],
+          [
+            2970,
+            -6470
+          ],
+          [
+            2970,
+            -6600
+          ],
+          [
+            2070,
+            -6600
+          ],
+          [
+            2070,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6562.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6470
+          ],
+          [
+            3210,
+            -6470
+          ],
+          [
+            3210,
+            -6600
+          ],
+          [
+            2970,
+            -6600
+          ],
+          [
+            2970,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6562.5,
+        "text": "سفلي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6470
+          ],
+          [
+            3470,
+            -6470
+          ],
+          [
+            3470,
+            -6600
+          ],
+          [
+            3210,
+            -6600
+          ],
+          [
+            3210,
+            -6470
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6562.5,
+        "text": "B2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6600
+          ],
+          [
+            700,
+            -6600
+          ],
+          [
+            700,
+            -6730
+          ],
+          [
+            300,
+            -6730
+          ],
+          [
+            300,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6692.5,
+        "text": "32.3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6600
+          ],
+          [
+            1220,
+            -6600
+          ],
+          [
+            1220,
+            -6730
+          ],
+          [
+            700,
+            -6730
+          ],
+          [
+            700,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6692.5,
+        "text": "81.8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6600
+          ],
+          [
+            1670,
+            -6600
+          ],
+          [
+            1670,
+            -6730
+          ],
+          [
+            1220,
+            -6730
+          ],
+          [
+            1220,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6692.5,
+        "text": "1860",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6600
+          ],
+          [
+            1870,
+            -6600
+          ],
+          [
+            1870,
+            -6730
+          ],
+          [
+            1670,
+            -6730
+          ],
+          [
+            1670,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6692.5,
+        "text": "44",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6600
+          ],
+          [
+            2070,
+            -6600
+          ],
+          [
+            2070,
+            -6730
+          ],
+          [
+            1870,
+            -6730
+          ],
+          [
+            1870,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6692.5,
+        "text": "T8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6600
+          ],
+          [
+            2970,
+            -6600
+          ],
+          [
+            2970,
+            -6730
+          ],
+          [
+            2070,
+            -6730
+          ],
+          [
+            2070,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6692.5,
+        "text": "S2 كانة مقفولة بخطافين ١٣٥°",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6600
+          ],
+          [
+            3210,
+            -6600
+          ],
+          [
+            3210,
+            -6730
+          ],
+          [
+            2970,
+            -6730
+          ],
+          [
+            2970,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6692.5,
+        "text": "كانة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6600
+          ],
+          [
+            3470,
+            -6600
+          ],
+          [
+            3470,
+            -6730
+          ],
+          [
+            3210,
+            -6730
+          ],
+          [
+            3210,
+            -6600
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6692.5,
+        "text": "B2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6730
+          ],
+          [
+            700,
+            -6730
+          ],
+          [
+            700,
+            -6860
+          ],
+          [
+            300,
+            -6860
+          ],
+          [
+            300,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6822.5,
+        "text": "29.8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6730
+          ],
+          [
+            1220,
+            -6730
+          ],
+          [
+            1220,
+            -6860
+          ],
+          [
+            700,
+            -6860
+          ],
+          [
+            700,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6822.5,
+        "text": "14.9",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6730
+          ],
+          [
+            1670,
+            -6730
+          ],
+          [
+            1670,
+            -6860
+          ],
+          [
+            1220,
+            -6860
+          ],
+          [
+            1220,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6822.5,
+        "text": "7440",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6730
+          ],
+          [
+            1870,
+            -6730
+          ],
+          [
+            1870,
+            -6860
+          ],
+          [
+            1670,
+            -6860
+          ],
+          [
+            1670,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6822.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6730
+          ],
+          [
+            2070,
+            -6730
+          ],
+          [
+            2070,
+            -6860
+          ],
+          [
+            1870,
+            -6860
+          ],
+          [
+            1870,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6822.5,
+        "text": "T18",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6730
+          ],
+          [
+            2970,
+            -6730
+          ],
+          [
+            2970,
+            -6860
+          ],
+          [
+            2070,
+            -6860
+          ],
+          [
+            2070,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6822.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6730
+          ],
+          [
+            3210,
+            -6730
+          ],
+          [
+            3210,
+            -6860
+          ],
+          [
+            2970,
+            -6860
+          ],
+          [
+            2970,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6822.5,
+        "text": "علوي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6730
+          ],
+          [
+            3470,
+            -6730
+          ],
+          [
+            3470,
+            -6860
+          ],
+          [
+            3210,
+            -6860
+          ],
+          [
+            3210,
+            -6730
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6822.5,
+        "text": "B3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6860
+          ],
+          [
+            700,
+            -6860
+          ],
+          [
+            700,
+            -6990
+          ],
+          [
+            300,
+            -6990
+          ],
+          [
+            300,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -6952.5,
+        "text": "44.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6860
+          ],
+          [
+            1220,
+            -6860
+          ],
+          [
+            1220,
+            -6990
+          ],
+          [
+            700,
+            -6990
+          ],
+          [
+            700,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -6952.5,
+        "text": "22.3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6860
+          ],
+          [
+            1670,
+            -6860
+          ],
+          [
+            1670,
+            -6990
+          ],
+          [
+            1220,
+            -6990
+          ],
+          [
+            1220,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -6952.5,
+        "text": "7440",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6860
+          ],
+          [
+            1870,
+            -6860
+          ],
+          [
+            1870,
+            -6990
+          ],
+          [
+            1670,
+            -6990
+          ],
+          [
+            1670,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -6952.5,
+        "text": "3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6860
+          ],
+          [
+            2070,
+            -6860
+          ],
+          [
+            2070,
+            -6990
+          ],
+          [
+            1870,
+            -6990
+          ],
+          [
+            1870,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -6952.5,
+        "text": "T18",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6860
+          ],
+          [
+            2970,
+            -6860
+          ],
+          [
+            2970,
+            -6990
+          ],
+          [
+            2070,
+            -6990
+          ],
+          [
+            2070,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -6952.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6860
+          ],
+          [
+            3210,
+            -6860
+          ],
+          [
+            3210,
+            -6990
+          ],
+          [
+            2970,
+            -6990
+          ],
+          [
+            2970,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -6952.5,
+        "text": "سفلي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6860
+          ],
+          [
+            3470,
+            -6860
+          ],
+          [
+            3470,
+            -6990
+          ],
+          [
+            3210,
+            -6990
+          ],
+          [
+            3210,
+            -6860
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -6952.5,
+        "text": "B3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -6990
+          ],
+          [
+            700,
+            -6990
+          ],
+          [
+            700,
+            -7120
+          ],
+          [
+            300,
+            -7120
+          ],
+          [
+            300,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7082.5,
+        "text": "21.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -6990
+          ],
+          [
+            1220,
+            -6990
+          ],
+          [
+            1220,
+            -7120
+          ],
+          [
+            700,
+            -7120
+          ],
+          [
+            700,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7082.5,
+        "text": "54.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -6990
+          ],
+          [
+            1670,
+            -6990
+          ],
+          [
+            1670,
+            -7120
+          ],
+          [
+            1220,
+            -7120
+          ],
+          [
+            1220,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7082.5,
+        "text": "1760",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -6990
+          ],
+          [
+            1870,
+            -6990
+          ],
+          [
+            1870,
+            -7120
+          ],
+          [
+            1670,
+            -7120
+          ],
+          [
+            1670,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7082.5,
+        "text": "31",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -6990
+          ],
+          [
+            2070,
+            -6990
+          ],
+          [
+            2070,
+            -7120
+          ],
+          [
+            1870,
+            -7120
+          ],
+          [
+            1870,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7082.5,
+        "text": "T8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -6990
+          ],
+          [
+            2970,
+            -6990
+          ],
+          [
+            2970,
+            -7120
+          ],
+          [
+            2070,
+            -7120
+          ],
+          [
+            2070,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7082.5,
+        "text": "S2 كانة مقفولة بخطافين ١٣٥°",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -6990
+          ],
+          [
+            3210,
+            -6990
+          ],
+          [
+            3210,
+            -7120
+          ],
+          [
+            2970,
+            -7120
+          ],
+          [
+            2970,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7082.5,
+        "text": "كانة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -6990
+          ],
+          [
+            3470,
+            -6990
+          ],
+          [
+            3470,
+            -7120
+          ],
+          [
+            3210,
+            -7120
+          ],
+          [
+            3210,
+            -6990
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7082.5,
+        "text": "B3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -7120
+          ],
+          [
+            700,
+            -7120
+          ],
+          [
+            700,
+            -7250
+          ],
+          [
+            300,
+            -7250
+          ],
+          [
+            300,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7212.5,
+        "text": "13.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -7120
+          ],
+          [
+            1220,
+            -7120
+          ],
+          [
+            1220,
+            -7250
+          ],
+          [
+            700,
+            -7250
+          ],
+          [
+            700,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7212.5,
+        "text": "11.2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -7120
+          ],
+          [
+            1670,
+            -7120
+          ],
+          [
+            1670,
+            -7250
+          ],
+          [
+            1220,
+            -7250
+          ],
+          [
+            1220,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7212.5,
+        "text": "5620",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -7120
+          ],
+          [
+            1870,
+            -7120
+          ],
+          [
+            1870,
+            -7250
+          ],
+          [
+            1670,
+            -7250
+          ],
+          [
+            1670,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7212.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -7120
+          ],
+          [
+            2070,
+            -7120
+          ],
+          [
+            2070,
+            -7250
+          ],
+          [
+            1870,
+            -7250
+          ],
+          [
+            1870,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7212.5,
+        "text": "T14",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -7120
+          ],
+          [
+            2970,
+            -7120
+          ],
+          [
+            2970,
+            -7250
+          ],
+          [
+            2070,
+            -7250
+          ],
+          [
+            2070,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7212.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -7120
+          ],
+          [
+            3210,
+            -7120
+          ],
+          [
+            3210,
+            -7250
+          ],
+          [
+            2970,
+            -7250
+          ],
+          [
+            2970,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7212.5,
+        "text": "علوي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -7120
+          ],
+          [
+            3470,
+            -7120
+          ],
+          [
+            3470,
+            -7250
+          ],
+          [
+            3210,
+            -7250
+          ],
+          [
+            3210,
+            -7120
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7212.5,
+        "text": "B4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -7250
+          ],
+          [
+            700,
+            -7250
+          ],
+          [
+            700,
+            -7380
+          ],
+          [
+            300,
+            -7380
+          ],
+          [
+            300,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7342.5,
+        "text": "13.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -7250
+          ],
+          [
+            1220,
+            -7250
+          ],
+          [
+            1220,
+            -7380
+          ],
+          [
+            700,
+            -7380
+          ],
+          [
+            700,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7342.5,
+        "text": "11.2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -7250
+          ],
+          [
+            1670,
+            -7250
+          ],
+          [
+            1670,
+            -7380
+          ],
+          [
+            1220,
+            -7380
+          ],
+          [
+            1220,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7342.5,
+        "text": "5620",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -7250
+          ],
+          [
+            1870,
+            -7250
+          ],
+          [
+            1870,
+            -7380
+          ],
+          [
+            1670,
+            -7380
+          ],
+          [
+            1670,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7342.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -7250
+          ],
+          [
+            2070,
+            -7250
+          ],
+          [
+            2070,
+            -7380
+          ],
+          [
+            1870,
+            -7380
+          ],
+          [
+            1870,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7342.5,
+        "text": "T14",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -7250
+          ],
+          [
+            2970,
+            -7250
+          ],
+          [
+            2970,
+            -7380
+          ],
+          [
+            2070,
+            -7380
+          ],
+          [
+            2070,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7342.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -7250
+          ],
+          [
+            3210,
+            -7250
+          ],
+          [
+            3210,
+            -7380
+          ],
+          [
+            2970,
+            -7380
+          ],
+          [
+            2970,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7342.5,
+        "text": "سفلي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -7250
+          ],
+          [
+            3470,
+            -7250
+          ],
+          [
+            3470,
+            -7380
+          ],
+          [
+            3210,
+            -7380
+          ],
+          [
+            3210,
+            -7250
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7342.5,
+        "text": "B4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -7380
+          ],
+          [
+            700,
+            -7380
+          ],
+          [
+            700,
+            -7510
+          ],
+          [
+            300,
+            -7510
+          ],
+          [
+            300,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7472.5,
+        "text": "13.8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -7380
+          ],
+          [
+            1220,
+            -7380
+          ],
+          [
+            1220,
+            -7510
+          ],
+          [
+            700,
+            -7510
+          ],
+          [
+            700,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7472.5,
+        "text": "35",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -7380
+          ],
+          [
+            1670,
+            -7380
+          ],
+          [
+            1670,
+            -7510
+          ],
+          [
+            1220,
+            -7510
+          ],
+          [
+            1220,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7472.5,
+        "text": "1460",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -7380
+          ],
+          [
+            1870,
+            -7380
+          ],
+          [
+            1870,
+            -7510
+          ],
+          [
+            1670,
+            -7510
+          ],
+          [
+            1670,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7472.5,
+        "text": "24",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -7380
+          ],
+          [
+            2070,
+            -7380
+          ],
+          [
+            2070,
+            -7510
+          ],
+          [
+            1870,
+            -7510
+          ],
+          [
+            1870,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7472.5,
+        "text": "T8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -7380
+          ],
+          [
+            2970,
+            -7380
+          ],
+          [
+            2970,
+            -7510
+          ],
+          [
+            2070,
+            -7510
+          ],
+          [
+            2070,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7472.5,
+        "text": "S2 كانة مقفولة بخطافين ١٣٥°",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -7380
+          ],
+          [
+            3210,
+            -7380
+          ],
+          [
+            3210,
+            -7510
+          ],
+          [
+            2970,
+            -7510
+          ],
+          [
+            2970,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7472.5,
+        "text": "كانة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -7380
+          ],
+          [
+            3470,
+            -7380
+          ],
+          [
+            3470,
+            -7510
+          ],
+          [
+            3210,
+            -7510
+          ],
+          [
+            3210,
+            -7380
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7472.5,
+        "text": "B4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -7510
+          ],
+          [
+            700,
+            -7510
+          ],
+          [
+            700,
+            -7640
+          ],
+          [
+            300,
+            -7640
+          ],
+          [
+            300,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7602.5,
+        "text": "39.3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -7510
+          ],
+          [
+            1220,
+            -7510
+          ],
+          [
+            1220,
+            -7640
+          ],
+          [
+            700,
+            -7640
+          ],
+          [
+            700,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7602.5,
+        "text": "24.8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -7510
+          ],
+          [
+            1670,
+            -7510
+          ],
+          [
+            1670,
+            -7640
+          ],
+          [
+            1220,
+            -7640
+          ],
+          [
+            1220,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7602.5,
+        "text": "8280",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -7510
+          ],
+          [
+            1870,
+            -7510
+          ],
+          [
+            1870,
+            -7640
+          ],
+          [
+            1670,
+            -7640
+          ],
+          [
+            1670,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7602.5,
+        "text": "3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -7510
+          ],
+          [
+            2070,
+            -7510
+          ],
+          [
+            2070,
+            -7640
+          ],
+          [
+            1870,
+            -7640
+          ],
+          [
+            1870,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7602.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -7510
+          ],
+          [
+            2970,
+            -7510
+          ],
+          [
+            2970,
+            -7640
+          ],
+          [
+            2070,
+            -7640
+          ],
+          [
+            2070,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7602.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -7510
+          ],
+          [
+            3210,
+            -7510
+          ],
+          [
+            3210,
+            -7640
+          ],
+          [
+            2970,
+            -7640
+          ],
+          [
+            2970,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7602.5,
+        "text": "علوي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -7510
+          ],
+          [
+            3470,
+            -7510
+          ],
+          [
+            3470,
+            -7640
+          ],
+          [
+            3210,
+            -7640
+          ],
+          [
+            3210,
+            -7510
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7602.5,
+        "text": "B5",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -7640
+          ],
+          [
+            700,
+            -7640
+          ],
+          [
+            700,
+            -7770
+          ],
+          [
+            300,
+            -7770
+          ],
+          [
+            300,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7732.5,
+        "text": "52.3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -7640
+          ],
+          [
+            1220,
+            -7640
+          ],
+          [
+            1220,
+            -7770
+          ],
+          [
+            700,
+            -7770
+          ],
+          [
+            700,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7732.5,
+        "text": "33.1",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -7640
+          ],
+          [
+            1670,
+            -7640
+          ],
+          [
+            1670,
+            -7770
+          ],
+          [
+            1220,
+            -7770
+          ],
+          [
+            1220,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7732.5,
+        "text": "8280",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -7640
+          ],
+          [
+            1870,
+            -7640
+          ],
+          [
+            1870,
+            -7770
+          ],
+          [
+            1670,
+            -7770
+          ],
+          [
+            1670,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7732.5,
+        "text": "4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -7640
+          ],
+          [
+            2070,
+            -7640
+          ],
+          [
+            2070,
+            -7770
+          ],
+          [
+            1870,
+            -7770
+          ],
+          [
+            1870,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7732.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -7640
+          ],
+          [
+            2970,
+            -7640
+          ],
+          [
+            2970,
+            -7770
+          ],
+          [
+            2070,
+            -7770
+          ],
+          [
+            2070,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7732.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -7640
+          ],
+          [
+            3210,
+            -7640
+          ],
+          [
+            3210,
+            -7770
+          ],
+          [
+            2970,
+            -7770
+          ],
+          [
+            2970,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7732.5,
+        "text": "سفلي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -7640
+          ],
+          [
+            3470,
+            -7640
+          ],
+          [
+            3470,
+            -7770
+          ],
+          [
+            3210,
+            -7770
+          ],
+          [
+            3210,
+            -7640
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7732.5,
+        "text": "B5",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -7770
+          ],
+          [
+            700,
+            -7770
+          ],
+          [
+            700,
+            -7900
+          ],
+          [
+            300,
+            -7900
+          ],
+          [
+            300,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7862.5,
+        "text": "59.3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -7770
+          ],
+          [
+            1220,
+            -7770
+          ],
+          [
+            1220,
+            -7900
+          ],
+          [
+            700,
+            -7900
+          ],
+          [
+            700,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7862.5,
+        "text": "96",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -7770
+          ],
+          [
+            1670,
+            -7770
+          ],
+          [
+            1670,
+            -7900
+          ],
+          [
+            1220,
+            -7900
+          ],
+          [
+            1220,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7862.5,
+        "text": "2000",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -7770
+          ],
+          [
+            1870,
+            -7770
+          ],
+          [
+            1870,
+            -7900
+          ],
+          [
+            1670,
+            -7900
+          ],
+          [
+            1670,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7862.5,
+        "text": "48",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -7770
+          ],
+          [
+            2070,
+            -7770
+          ],
+          [
+            2070,
+            -7900
+          ],
+          [
+            1870,
+            -7900
+          ],
+          [
+            1870,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7862.5,
+        "text": "T10",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -7770
+          ],
+          [
+            2970,
+            -7770
+          ],
+          [
+            2970,
+            -7900
+          ],
+          [
+            2070,
+            -7900
+          ],
+          [
+            2070,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7862.5,
+        "text": "S2 كانة مقفولة بخطافين ١٣٥°",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -7770
+          ],
+          [
+            3210,
+            -7770
+          ],
+          [
+            3210,
+            -7900
+          ],
+          [
+            2970,
+            -7900
+          ],
+          [
+            2970,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7862.5,
+        "text": "كانة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -7770
+          ],
+          [
+            3470,
+            -7770
+          ],
+          [
+            3470,
+            -7900
+          ],
+          [
+            3210,
+            -7900
+          ],
+          [
+            3210,
+            -7770
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7862.5,
+        "text": "B5",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -7900
+          ],
+          [
+            700,
+            -7900
+          ],
+          [
+            700,
+            -8030
+          ],
+          [
+            300,
+            -8030
+          ],
+          [
+            300,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -7992.5,
+        "text": "19.8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -7900
+          ],
+          [
+            1220,
+            -7900
+          ],
+          [
+            1220,
+            -8030
+          ],
+          [
+            700,
+            -8030
+          ],
+          [
+            700,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -7992.5,
+        "text": "12.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -7900
+          ],
+          [
+            1670,
+            -7900
+          ],
+          [
+            1670,
+            -8030
+          ],
+          [
+            1220,
+            -8030
+          ],
+          [
+            1220,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -7992.5,
+        "text": "6280",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -7900
+          ],
+          [
+            1870,
+            -7900
+          ],
+          [
+            1870,
+            -8030
+          ],
+          [
+            1670,
+            -8030
+          ],
+          [
+            1670,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -7992.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -7900
+          ],
+          [
+            2070,
+            -7900
+          ],
+          [
+            2070,
+            -8030
+          ],
+          [
+            1870,
+            -8030
+          ],
+          [
+            1870,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -7992.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -7900
+          ],
+          [
+            2970,
+            -7900
+          ],
+          [
+            2970,
+            -8030
+          ],
+          [
+            2070,
+            -8030
+          ],
+          [
+            2070,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -7992.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -7900
+          ],
+          [
+            3210,
+            -7900
+          ],
+          [
+            3210,
+            -8030
+          ],
+          [
+            2970,
+            -8030
+          ],
+          [
+            2970,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -7992.5,
+        "text": "علوي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -7900
+          ],
+          [
+            3470,
+            -7900
+          ],
+          [
+            3470,
+            -8030
+          ],
+          [
+            3210,
+            -8030
+          ],
+          [
+            3210,
+            -7900
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -7992.5,
+        "text": "B6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -8030
+          ],
+          [
+            700,
+            -8030
+          ],
+          [
+            700,
+            -8160
+          ],
+          [
+            300,
+            -8160
+          ],
+          [
+            300,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -8122.5,
+        "text": "19.8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -8030
+          ],
+          [
+            1220,
+            -8030
+          ],
+          [
+            1220,
+            -8160
+          ],
+          [
+            700,
+            -8160
+          ],
+          [
+            700,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -8122.5,
+        "text": "12.6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -8030
+          ],
+          [
+            1670,
+            -8030
+          ],
+          [
+            1670,
+            -8160
+          ],
+          [
+            1220,
+            -8160
+          ],
+          [
+            1220,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -8122.5,
+        "text": "6280",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -8030
+          ],
+          [
+            1870,
+            -8030
+          ],
+          [
+            1870,
+            -8160
+          ],
+          [
+            1670,
+            -8160
+          ],
+          [
+            1670,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -8122.5,
+        "text": "2",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -8030
+          ],
+          [
+            2070,
+            -8030
+          ],
+          [
+            2070,
+            -8160
+          ],
+          [
+            1870,
+            -8160
+          ],
+          [
+            1870,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -8122.5,
+        "text": "T16",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -8030
+          ],
+          [
+            2970,
+            -8030
+          ],
+          [
+            2970,
+            -8160
+          ],
+          [
+            2070,
+            -8160
+          ],
+          [
+            2070,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -8122.5,
+        "text": "S1 سيخ مستقيم",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -8030
+          ],
+          [
+            3210,
+            -8030
+          ],
+          [
+            3210,
+            -8160
+          ],
+          [
+            2970,
+            -8160
+          ],
+          [
+            2970,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -8122.5,
+        "text": "سفلي",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -8030
+          ],
+          [
+            3470,
+            -8030
+          ],
+          [
+            3470,
+            -8160
+          ],
+          [
+            3210,
+            -8160
+          ],
+          [
+            3210,
+            -8030
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -8122.5,
+        "text": "B6",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            300,
+            -8160
+          ],
+          [
+            700,
+            -8160
+          ],
+          [
+            700,
+            -8290
+          ],
+          [
+            300,
+            -8290
+          ],
+          [
+            300,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 500,
+        "y": -8252.5,
+        "text": "22.3",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            700,
+            -8160
+          ],
+          [
+            1220,
+            -8160
+          ],
+          [
+            1220,
+            -8290
+          ],
+          [
+            700,
+            -8290
+          ],
+          [
+            700,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 960,
+        "y": -8252.5,
+        "text": "56.4",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1220,
+            -8160
+          ],
+          [
+            1670,
+            -8160
+          ],
+          [
+            1670,
+            -8290
+          ],
+          [
+            1220,
+            -8290
+          ],
+          [
+            1220,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1445,
+        "y": -8252.5,
+        "text": "1660",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1670,
+            -8160
+          ],
+          [
+            1870,
+            -8160
+          ],
+          [
+            1870,
+            -8290
+          ],
+          [
+            1670,
+            -8290
+          ],
+          [
+            1670,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1770,
+        "y": -8252.5,
+        "text": "34",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            1870,
+            -8160
+          ],
+          [
+            2070,
+            -8160
+          ],
+          [
+            2070,
+            -8290
+          ],
+          [
+            1870,
+            -8290
+          ],
+          [
+            1870,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 1970,
+        "y": -8252.5,
+        "text": "T8",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2070,
+            -8160
+          ],
+          [
+            2970,
+            -8160
+          ],
+          [
+            2970,
+            -8290
+          ],
+          [
+            2070,
+            -8290
+          ],
+          [
+            2070,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 2520,
+        "y": -8252.5,
+        "text": "S2 كانة مقفولة بخطافين ١٣٥°",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            2970,
+            -8160
+          ],
+          [
+            3210,
+            -8160
+          ],
+          [
+            3210,
+            -8290
+          ],
+          [
+            2970,
+            -8290
+          ],
+          [
+            2970,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3090,
+        "y": -8252.5,
+        "text": "كانة",
+        "height": 55,
+        "align": "center"
+      },
+      {
+        "kind": "polyline",
+        "points": [
+          [
+            3210,
+            -8160
+          ],
+          [
+            3470,
+            -8160
+          ],
+          [
+            3470,
+            -8290
+          ],
+          [
+            3210,
+            -8290
+          ],
+          [
+            3210,
+            -8160
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "x": 3340,
+        "y": -8252.5,
+        "text": "B6",
+        "height": 55,
+        "align": "center"
+      }
+    ]
+  }
+}

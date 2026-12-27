@@ -5,7 +5,7 @@
     <LangVersion>9.0</LangVersion>
     <Nullable>disable</Nullable>
     <AssemblyName>aicad</AssemblyName>
-    <Version>0.2.0</Version>
+    <Version>0.2.1</Version>
     <RootNamespace>AiCad.Cli</RootNamespace>
   </PropertyGroup>
   <ItemGroup>

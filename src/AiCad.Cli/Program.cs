@@ -14,13 +14,14 @@ namespace AiCad.Cli
             {
                 // Double-click friendly: run the only DXF in this folder, else explain and wait.
                 var here = Directory.GetFiles(Directory.GetCurrentDirectory(), "*.dxf");
-                Console.WriteLine("AiCad Beam Agent 0.2.0 — قراءة جدول كمرات من DXF وحساب جدول التسليح");
+                Console.WriteLine("AiCad Beam Agent 0.2.1 — قراءة جدول كمرات من DXF وحساب جدول التسليح");
                 Console.WriteLine();
                 if (here.Length == 1)
                 {
                     Console.WriteLine("لقيت ملف واحد في الفولدر: " + Path.GetFileName(here[0]));
                     Console.WriteLine();
-                    return Run(new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { { "dxf", here[0] } }) ;
+                    var o = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { { "dxf", here[0] }, { "wait", "true" } };
+                    return Run(o);
                 }
                 Console.WriteLine("طريقة الاستخدام:");
                 Console.WriteLine("  ١) حط ملف DXF في نفس فولدر aicad.exe (ملف واحد بس)");
@@ -88,27 +89,38 @@ namespace AiCad.Cli
             var res = Analyzer.Run(dump, conv, settingsPath, true);
             foreach (var n in stats.Notes) res.Warnings.Add(n);
 
-            Console.WriteLine("AiCad Beam Agent 0.2.0");
-            Console.WriteLine("الملف: " + dump.File + "  ·  نصوص: " + dump.Texts.Count + "  ·  خطوط: " + dump.Lines.Count
-                              + "  ·  بلوكات: " + stats.Inserts);
-            Console.WriteLine("الحالة: " + res.Status + "  ·  كمرات: " + res.Beams.Count
-                              + "  ·  وزن الحديد: " + Format.Kg(res.TotalWeightKg) + " كجم");
+            var sb = new System.Text.StringBuilder();
+            sb.AppendLine("AiCad Beam Agent 0.2.1");
+            sb.AppendLine("الملف: " + dump.File + "  ·  نصوص: " + dump.Texts.Count + "  ·  خطوط: " + dump.Lines.Count
+                          + "  ·  بلوكات: " + stats.Inserts + " (اتفك منها " + stats.BlocksExpanded + ")");
+            sb.AppendLine("الحالة: " + res.Status + "  ·  كمرات: " + res.Beams.Count
+                          + "  ·  وزن الحديد: " + Format.Kg(res.TotalWeightKg) + " كجم");
             foreach (var b in res.Beams)
-                Console.WriteLine("  " + b.Mark + "  " + Format.Num(b.WidthMm / 10) + "×" + Format.Num(b.DepthMm / 10)
-                                  + "  بحر " + Format.Num(b.SpanMm / 1000) + " م  ·  علوي " + JoinBars(b.Top)
-                                  + "  ·  سفلي " + JoinBars(b.Bottom) + "  ·  " + b.Stirrup);
-            foreach (var w in res.Warnings) Console.WriteLine("  ! " + w);
+                sb.AppendLine("  " + b.Mark + "  " + Format.Num(b.WidthMm / 10) + "×" + Format.Num(b.DepthMm / 10)
+                              + "  بحر " + Format.Num(b.SpanMm / 1000) + " م  ·  علوي " + JoinBars(b.Top)
+                              + "  ·  سفلي " + JoinBars(b.Bottom) + "  ·  " + b.Stirrup);
+            foreach (var w in res.Warnings) sb.AppendLine("  ! " + w);
+            Console.WriteLine(sb.ToString());
 
             string outPath;
             if (opt.TryGetValue("out", out outPath)) File.WriteAllText(outPath, Io.ResultToJson(res).ToJson(true));
             string csv;
+            string reportPath = Path.ChangeExtension(dxf, ".report.txt");
             if (opt.TryGetValue("csv", out csv)) WriteBbsCsv(res, csv);
             if (!opt.ContainsKey("out") && !opt.ContainsKey("csv"))
             {
-                var sidecar = Io.SidecarPath(dxf);
                 File.WriteAllText(Path.ChangeExtension(dxf, ".result.json"), Io.ResultToJson(res).ToJson(true));
                 WriteBbsCsv(res, Path.ChangeExtension(dxf, ".bbs.csv"));
-                Console.WriteLine("اتكتب: " + Path.ChangeExtension(dxf, ".result.json") + " و " + Path.ChangeExtension(dxf, ".bbs.csv"));
+                Console.WriteLine("اتكتب: " + Path.ChangeExtension(dxf, ".bbs.csv") + "  و  " + Path.ChangeExtension(dxf, ".result.json"));
+            }
+            try { File.WriteAllText(reportPath, sb.ToString(), new System.Text.UTF8Encoding(true)); Console.WriteLine("التقرير: " + reportPath); }
+            catch (Exception) { }
+
+            if (opt.ContainsKey("wait"))
+            {
+                Console.WriteLine();
+                Console.WriteLine("اضغط أي زر للإغلاق...");
+                try { Console.ReadKey(true); } catch (Exception) { }
             }
             return res.Status == "error" ? 1 : 0;
         }
